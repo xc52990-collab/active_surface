@@ -1,0 +1,38 @@
+# Jupyter 自动生成的检查点
+.ipynb_checkpoints/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Mac 系统文件
+.DS_Store
+
+# 数据文件夹
+data/
+datasets/
+
+# 运行输出结果
+outputs/
+results/
+runs/
+figures/
+
+# 模型文件
+*.pt
+*.pth
+*.ckpt
+
+# 大型数组文件
+*.npy
+*.npz
+*.mat
+
+# 日志文件
+*.log
